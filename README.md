@@ -29,3 +29,35 @@ O objetivo é comparar **o número de trocas e o número de iterações** de cad
 | Bucket Sort     | Distribui os elementos em “baldes” e os ordena separadamente. |
 
 ---
+### Vetor 1 (Aleatório)
+
+| Algoritmo       | Trocas | Iterações |
+|-----------------|--------|-----------|
+| Bubble Sort     | 78     | 180       |
+| Selection Sort  | 18     | 190       |
+| Cocktail Sort   | 78     | 154       |
+| Comb Sort       | 22     | 129       |
+| Gnome Sort      | 78     | 176       |
+| Bucket Sort     | 19     | 39        |
+
+### Vetor 2 (Ordenado)
+
+| Algoritmo       | Trocas | Iterações |
+|-----------------|--------|-----------|
+| Bubble Sort     | 0      | 19        |
+| Selection Sort  | 0      | 190       |
+| Cocktail Sort   | 0      | 19        |
+| Comb Sort       | 0      | 110       |
+| Gnome Sort      | 0      | 20        |
+| Bucket Sort     | 0      | 20        |
+
+### Vetor 3 (Inverso)
+
+| Algoritmo       | Trocas | Iterações |
+|-----------------|--------|-----------|
+| Bubble Sort     | 190    | 190       |
+| Selection Sort  | 10     | 190       |
+| Cocktail Sort   | 190    | 190       |
+| Comb Sort       | 18     | 129       |
+| Gnome Sort      | 190    | 400       |
+| Bucket Sort     | 74     | 94        |
