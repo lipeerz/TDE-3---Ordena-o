@@ -61,3 +61,22 @@ O objetivo é comparar **o número de trocas e o número de iterações** de cad
 | Comb Sort       | 18     | 129       |
 | Gnome Sort      | 190    | 400       |
 | Bucket Sort     | 74     | 94        |
+
+
+
+## Ranking de Eficiência
+
+### Menos Trocas
+| Vetor          | Melhor Algoritmo | Trocas |
+|----------------|-----------------|--------|
+| Vetor 1        | Selection Sort  | 18     |
+| Vetor 2        | Todos iguais    | 0      |
+| Vetor 3        | Comb Sort       | 18     |
+
+### Menos Iterações
+| Vetor          | Melhor Algoritmo | Iterações |
+|----------------|-----------------|-----------|
+| Vetor 1        | Bucket Sort     | 39        |
+| Vetor 2        | Bubble / Cocktail | 19      |
+| Vetor 3        | Bucket Sort     | 94        |
+
