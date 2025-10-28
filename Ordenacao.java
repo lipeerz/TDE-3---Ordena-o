@@ -1,6 +1,5 @@
 public class Ordenacao {
 
-    
     public static void bubbleSortFlag(int[] vetor) {
         int n = vetor.length;
         boolean trocou;
@@ -24,7 +23,6 @@ public class Ordenacao {
         System.out.println("Bubble Sort - Trocas: " + trocas + " | Iterações: " + iteracoes);
     }
 
-  
     public static void selectionSort(int[] vetor) {
         int n = vetor.length;
         int trocas = 0, iteracoes = 0;
@@ -48,7 +46,6 @@ public class Ordenacao {
         System.out.println("Selection Sort - Trocas: " + trocas + " | Iterações: " + iteracoes);
     }
 
-    
     public static void cocktailSort(int[] vetor) {
         boolean trocou = true;
         int inicio = 0, fim = vetor.length - 1;
@@ -88,7 +85,6 @@ public class Ordenacao {
         System.out.println("Cocktail Sort - Trocas: " + trocas + " | Iterações: " + iteracoes);
     }
 
-    
     public static void combSort(int[] vetor) {
         int n = vetor.length;
         int gap = n;
@@ -116,7 +112,6 @@ public class Ordenacao {
         System.out.println("Comb Sort - Trocas: " + trocas + " | Iterações: " + iteracoes);
     }
 
-    
     public static void gnomeSort(int[] vetor) {
         int i = 0;
         int trocas = 0, iteracoes = 0;
@@ -137,7 +132,6 @@ public class Ordenacao {
         System.out.println("Gnome Sort - Trocas: " + trocas + " | Iterações: " + iteracoes);
     }
 
-    
     public static void bucketSort(int[] vetor) {
         int n = vetor.length;
         int trocas = 0, iteracoes = 0;
@@ -184,7 +178,6 @@ public class Ordenacao {
         System.out.println("Bucket Sort - Trocas: " + trocas + " | Iterações: " + iteracoes);
     }
 
-    
     public static void main(String[] args) {
         int[] vetor1 = {12, 18, 9, 25, 17, 31, 22, 27, 16, 13, 19, 23, 20, 30, 14, 11, 15, 24, 26, 28};
         int[] vetor2 = {5, 7, 9, 10, 12, 14, 15, 17, 19, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32};
